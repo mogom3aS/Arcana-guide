@@ -1,0 +1,22 @@
+window.DB_SKILL_NAMES = {
+  "evoke": "Evoke",
+  "darkresurrection": "Dark Resurrection",
+  "unlimitedshuffle": "Unlimited Shuffle",
+  "lightstream": "Lightstream",
+  "callofdestiny": "Call of Destiny",
+  "spineflower": "Dancing of Spineflower",
+  "stampede": "Mysterious Stampede",
+  "returnskill": "Return",
+  "emperor": "Emperor",
+  "tskill": "T Skill",
+  "knight": "Knight",
+  "stampedecod": "Stampede + CoD",
+  "other": "Awakening, Bleed, etc.",
+  "grudge": "Grudge",
+  "raidcaptain": "Raid Captain",
+  "adrenaline": "Adrenaline",
+  "curseddoll": "Cursed Doll",
+  "hitmaster": "Hit Master",
+  "massincrease": "Mass Increase",
+  "azena": "Azena's Blessing"
+};

@@ -1,0 +1,89 @@
+site_name: Arcana
+site_url: https://mogom3as.github.io/Arcana-guide/
+site_description: Lost Ark Emperor Arcana guide
+theme:
+  name: material
+  custom_dir: overrides
+  palette:
+    scheme: slate
+    primary: black
+    accent: pink
+  font: false
+  icon:
+    logo: material/cards-playing-outline
+  favicon: assets/favicon.svg
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.instant.prefetch
+    - navigation.footer
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.tracking
+    - toc.integrate
+    - toc.follow
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+extra_css:
+  - stylesheets/fonts.css
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/site-utils.js
+  - javascripts/extra.js
+  - javascripts/build-data.js
+  - javascripts/build-stats-badge.js
+  - javascripts/skill-data.js
+  - javascripts/skill-names.js
+  - javascripts/rune-data.js
+  - javascripts/skill-setup.js
+  - javascripts/core-options-data.js
+  - javascripts/ap-node-names.js
+  - javascripts/ark-passive-tree.js
+  - javascripts/gem-priority.js
+  - javascripts/rotation-line.js
+  - javascripts/skill-tooltip.js
+  - javascripts/ark-core-badge.js
+  - javascripts/rune-tooltip.js
+  - javascripts/rotation-practice.js
+  - javascripts/dps-chart.js
+  - javascripts/last-updated.js
+  - javascripts/image-lightbox.js
+extra:
+  generator: false
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.superfences
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Essentials: essentials.md
+  - Builds:
+      - 222 Shuffle Dance ★: shuffle-dance.md
+      - 221 Dark Collection: dark-collection.md
+  - Additional Resources: resources.md
+
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+    absolute_links: warn
+  links:
+    not_found: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    anchors: warn
